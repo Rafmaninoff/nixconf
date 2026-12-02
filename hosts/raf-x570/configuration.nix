@@ -41,7 +41,7 @@
     "amdgpu"
     "ntsync"
   ];
-  services.scx = {
+  services.scx-loader = {
     enable = true;
   };
 
