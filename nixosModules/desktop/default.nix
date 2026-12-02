@@ -15,7 +15,6 @@
     ./sound.nix
     ./sunshine-moonlight.nix
     ./openrgb.nix
-    ./vram-prio.nix
   ];
 
   options.has.defaultDesktopPackages = lib.mkOption {
