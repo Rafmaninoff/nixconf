@@ -128,7 +128,5 @@
 
   has.libvirt = false;
 
-  vram-prio = true;
-
   system.stateVersion = "25.05";
 }
