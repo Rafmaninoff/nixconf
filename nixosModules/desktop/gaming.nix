@@ -48,6 +48,8 @@ in
       steam = pkgs.steam.override {
         extraPkgs =
           pkgs: with pkgs; [
+            gtk3
+            libdecor
             libxcursor
             libxi
             libXinerama
