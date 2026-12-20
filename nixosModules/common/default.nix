@@ -15,7 +15,6 @@
     ./locale.nix
     ./distrobox.nix
     ./libvirt.nix
-    ./radicle.nix
   ];
 
 }
