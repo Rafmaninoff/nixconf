@@ -52,6 +52,7 @@
       myOverlays = [
         inputs.rust-overlay.overlays.default
         inputs.nix-cachyos-kernel.overlays.pinned
+        inputs.recomplauncher.overlays.default
       ];
       pkgs = import nixpkgs {
         inherit system;

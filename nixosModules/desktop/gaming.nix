@@ -3,6 +3,7 @@
   pkgs-stable,
   lib,
   config,
+  inputs,
   ...
 }:
 with lib;
@@ -101,6 +102,10 @@ in
         xwayland-run
         cemu
         umu-launcher
+        heroic
+        (recomplauncher.override {
+          extraPkgs = pkgs: [ pkgs.libdecor ];
+        })
         (wrapOBS {
           plugins = with obs-studio-plugins; [
             obs-vkcapture
@@ -120,7 +125,7 @@ in
             gst_all_1.gstreamer
           ];
         })
-        heroic
+
       ])
       ++ (with pkgs-stable; [
         melonDS

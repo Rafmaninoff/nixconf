@@ -120,6 +120,7 @@
       "com.discordapp.Discord"
       "com.github.flxzt.rnote"
       "com.parsecgaming.parsec"
+      "app.fluxer.Fluxer"
     ];
   };
 
